@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>GOG-Vault</Name>
+  <Repository>ghcr.io/northern-creative-inc/gog-vault:latest</Repository>
+  <Registry>https://github.com/orgs/Northern-Creative-Inc/packages/container/package/gog-vault</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
+  <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
+  <Changes>
+### 0.1.0
+- First release: connect your GOG account, library sync, poster grid with search and filters, background downloads that resume, checks against GOG's checksums, game updates, checking every file in the vault, speed limit, minimum free space, download to your computer and Purge vault.
+</Changes>
+  <Overview>Keeps a copy of your GOG library on your server. GOG Vault lists every game your GOG account owns as a poster grid, and downloads the ones you pick (or the whole library) in the background into a folder on your array, as plain files. Downloads resume after interruptions, are checked against GOG's checksums, and new game versions can replace old ones.&#xD;
+&#xD;
+To connect your GOG account you sign in on GOG's own page; your email and password never reach GOG Vault. It keeps only GOG's access tokens and your GOG username, encrypted.&#xD;
+&#xD;
+WARNING: GOG Vault has no login of its own. Anyone who can open it can use it, and it stays connected to your GOG account. Keep it on your LAN. To reach it from outside, use a VPN, or put your own authentication (Authelia, Authentik, Cloudflare Access) in front of your reverse proxy and add the proxy's host name to Allowed hosts.&#xD;
+&#xD;
+Free to use, not open source, unofficial and not affiliated with GOG.</Overview>
+  <Category>Downloaders: Tools:</Category>
+  <WebUI>http://[IP]:[PORT:8080]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/gog-vault.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/gog-vault.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <Requires/>
+  <Config Name="Web UI port" Target="8080" Default="8080" Mode="tcp" Description="Port the web interface answers on." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="Vault" Target="/vault" Default="/mnt/user/data/media/games/gog" Mode="rw" Description="Where downloaded games go, one folder per game. To keep them somewhere else, change this path." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/media/games/gog</Config>
+  <Config Name="App data" Target="/data" Default="/mnt/user/appdata/gog-vault" Mode="rw" Description="Database, the install's own encryption key and cached artwork. Back it up." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/gog-vault</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User the app runs as (99 is Unraid's nobody). Never 0." Type="Variable" Display="advanced" Required="true" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group the app runs as (100 is Unraid's users)." Type="Variable" Display="advanced" Required="true" Mask="false">100</Config>
+  <Config Name="Allowed hosts" Target="ALLOWED_HOSTS" Default="" Mode="" Description="Extra host names the app answers to, comma separated, for a reverse proxy (put your own login in front of it). IP addresses, the server's name and .local, .lan, .internal and .home.arpa names work without this." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Log level" Target="RUST_LOG" Default="info" Mode="" Description="debug, info, warn or error." Type="Variable" Display="advanced" Required="false" Mask="false">info</Config>
+</Container>

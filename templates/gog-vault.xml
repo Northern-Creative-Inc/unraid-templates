@@ -26,6 +26,8 @@ Free to use, not open source, unofficial and not affiliated with GOG.</Overview>
   <ExtraSearchTerms>gog games backup library downloader drm-free installers</ExtraSearchTerms>
   <Date>2026-12-07</Date>
   <License>Freeware: free to use, not open source</License>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-library.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-game.png</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <Requires/>

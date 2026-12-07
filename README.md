@@ -73,5 +73,8 @@ Found a problem, or have a question or an idea? Email support@northerncreative.i
 
 ## License
 
-The templates, icons and notes in this repository are MIT licensed (see [LICENSE](LICENSE)). The apps themselves have
+The templates and notes in this repository are MIT licensed (see [LICENSE](LICENSE)). The apps themselves have
 their own licenses: GOG Vault is free to use but not open source, and its license is shown in the app under Terms.
+
+The icons and screenshots aren't covered by the MIT license: the GOG Vault icon belongs to Northern Creative, and the
+game artwork in the screenshots belongs to its publishers.

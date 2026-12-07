@@ -8,7 +8,7 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
-### 0.1.0
+### 1.0.0
 - First release: connect your GOG account, library sync, poster grid with search and filters, background downloads that resume, checks against GOG's checksums, game updates, checking every file in the vault, speed limit, minimum free space, download to your computer and Purge vault.
 </Changes>
   <Overview>Keeps a copy of your GOG library on your server. GOG Vault lists every game your GOG account owns as a poster grid, and downloads the ones you pick (or the whole library) in the background into a folder on your array, as plain files. Downloads resume after interruptions, are checked against GOG's checksums, and new game versions can replace old ones.&#xD;

@@ -1,0 +1,63 @@
+name: Bug report
+description: Something isn't working the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The more you can tell us, the faster it gets fixed.
+        Please don't paste anything private, like your GOG email, tokens or the contents of `secrets.json`.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - GOG Vault
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It's in the footer of every page, and in the first line of the container's log.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How do you run it?
+      options:
+        - Unraid (Community Applications)
+        - Docker Compose or Portainer
+        - docker run
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps that lead to the problem, if you know them.
+      placeholder: |
+        1. Open a game's page
+        2. Click Download
+        3. ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The container's log around the time it happened, if you have it. On Unraid, click the app's icon and choose Logs.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, your browser, or anything else that might help. You can drag images straight into this box.

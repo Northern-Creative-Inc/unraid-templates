@@ -1,0 +1,36 @@
+name: Feature request
+description: An idea for something new, or a way to make something better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea. Telling us the problem behind it helps as much as the idea itself.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - GOG Vault
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem?
+      description: What are you trying to do, and what gets in the way?
+      placeholder: I'd like to ..., but right now I have to ...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+      description: How you picture it working.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Other ways you've tried, examples from other apps, or mockups. You can drag images straight into this box.

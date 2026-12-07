@@ -20,8 +20,12 @@ WARNING: GOG Vault has no login of its own. Anyone who can open it can use it, a
 Free to use, not open source, unofficial and not affiliated with GOG.</Overview>
   <Category>Downloaders: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/gog-vault.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/gog-vault.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/templates/gog-vault.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/icons/gog-vault.png</Icon>
+  <ReadMe>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/README.md</ReadMe>
+  <ExtraSearchTerms>gog games backup library downloader drm-free installers</ExtraSearchTerms>
+  <Date>2026-12-07</Date>
+  <License>Freeware: free to use, not open source</License>
   <ExtraParams/>
   <PostArgs/>
   <Requires/>

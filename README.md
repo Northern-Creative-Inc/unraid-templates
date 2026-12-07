@@ -70,3 +70,8 @@ Open `http://<your server>:8080` and connect your GOG account.
 ### Support
 
 Found a problem, or have a question or an idea? Email support@northerncreative.io, or open an issue here.
+
+## License
+
+The templates, icons and notes in this repository are MIT licensed (see [LICENSE](LICENSE)). The apps themselves have
+their own licenses: GOG Vault is free to use but not open source, and its license is shown in the app under Terms.

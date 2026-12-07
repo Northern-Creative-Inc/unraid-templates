@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Northern Creative is a small studio making self-hosted apps for home servers and homelabs. GOG Vault keeps a copy of your GOG library on your server. Questions or problems? Email support@northerncreative.io.</Profile>
+  <Icon>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/gog-vault.png</Icon>
+  <WebPage>https://www.northerncreative.io/</WebPage>
+</CommunityApplications>

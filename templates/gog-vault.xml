@@ -8,6 +8,11 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
+### 1.0.3
+- The Overall amount on the Downloads page counts games that finished since the queue started, instead of only those still downloading.
+- The download count beside Downloads shows a tenth of a percent below 10%, so a big queue no longer sits at 0%.
+- Games and files waiting in the queue say Queued, instead of 0%, so it's clear what is actually downloading.
+
 ### 1.0.2
 - Installers in parts and the Overall amount on the Downloads page move as files come in, without reloading the page.
 

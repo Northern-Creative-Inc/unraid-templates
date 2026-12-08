@@ -8,6 +8,9 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
+### 1.0.2
+- Installers in parts and the Overall amount on the Downloads page move as files come in, without reloading the page.
+
 ### 1.0.1
 - Check files keeps its round key while the files are checked, filling as the check goes, instead of turning into a grey button with words.
 

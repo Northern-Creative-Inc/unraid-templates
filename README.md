@@ -19,7 +19,8 @@ Authentik, Cloudflare Access) in front of your reverse proxy and add the proxy's
 
 ### On Unraid
 
-Search for **GOG Vault** in Community Applications and install it. The template asks for two folders:
+Search for **GOG Vault** in Community Applications and install it, or open
+[its Community Applications page](https://ca.unraid.net/apps/gog-vault-13zrvr81ytzrg0). The template asks for two folders:
 
 - **Vault**: where your games go, one folder per game. The default is `/mnt/user/data/media/games/gog`.
 - **App data**: the database, this install's encryption key and cached artwork. Back it up.

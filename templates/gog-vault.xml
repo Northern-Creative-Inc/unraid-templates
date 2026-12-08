@@ -8,6 +8,9 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
+### 1.0.1
+- Check files keeps its round key while the files are checked, filling as the check goes, instead of turning into a grey button with words.
+
 ### 1.0.0
 - First release: connect your GOG account, library sync, poster grid with search and filters, background downloads that resume, checks against GOG's checksums, game updates, checking every file in the vault, speed limit, minimum free space, download to your computer and Purge vault.
 </Changes>

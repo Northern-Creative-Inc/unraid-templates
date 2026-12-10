@@ -8,6 +8,17 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
+### 1.1.0
+- Automatic sync is on for new installs, once a day. Installs that have synced before keep their setting.
+- A banner says when games, or updates to games in your vault, only download when you pick them, with a link to download or update automatically. It can be closed, like the sync banner.
+- A downloading game's poster fills from the left, and its row in the sidebar fills the same way with its percent in green. Paused games fill in amber. Checking a game's files fills them in purple, with how far the check has come on the poster.
+- Percents show a tenth below 10% everywhere, like the download count beside Downloads.
+- The sidebar keeps up with downloads: a game no longer says Queued once it's downloading, rows update while you move through the list with the keyboard, and the menu key no longer covers the percent.
+- The library updates when a download is queued or a check starts or ends, even when nothing else is downloading, without undoing a filter you just picked.
+- The search takes several platforms at once: Linux and Windows together shows games for either. Searching from another page opens the library with the search field still ready to type in. The search box mentions languages.
+- The Settings menu lists its pages without headings, with the Danger zone set apart.
+- On phones, there's space between the search bar and the banner under it.
+
 ### 1.0.3
 - The Overall amount on the Downloads page counts games that finished since the queue started, instead of only those still downloading.
 - The download count beside Downloads shows a tenth of a percent below 10%, so a big queue no longer sits at 0%.

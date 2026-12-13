@@ -50,6 +50,11 @@ Free to use, not open source, unofficial and not affiliated with GOG.</Overview>
   <License>Freeware: free to use, not open source</License>
   <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-library.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-game.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-downloads.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-in-vault.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-search.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-menu.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Northern-Creative-Inc/unraid-templates/main/screenshots/gog-vault-settings.png</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <Requires/>

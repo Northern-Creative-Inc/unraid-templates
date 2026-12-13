@@ -8,6 +8,13 @@
   <Support>https://github.com/Northern-Creative-Inc/unraid-templates/issues</Support>
   <Project>https://github.com/Northern-Creative-Inc/unraid-templates</Project>
   <Changes>
+### 1.2.0
+- Check files works while another check is running, from the game's page and from the sidebar: the game waits its turn and starts by itself. Its page and its row in the sidebar say it's waiting. Restarting GOG Vault clears the line.
+- Check files in the sidebar no longer says it's checking a game when another check kept it from starting.
+- Check all files in the download settings can wait its turn too, and covers any game still waiting.
+- Each game's page keeps what its last check found until GOG Vault restarts, instead of losing it to the next game's check.
+- Fixes a rare case where the download settings page could freeze when opened during a check.
+
 ### 1.1.0
 - Automatic sync is on for new installs, once a day. Installs that have synced before keep their setting.
 - A banner says when games, or updates to games in your vault, only download when you pick them, with a link to download or update automatically. It can be closed, like the sync banner.
